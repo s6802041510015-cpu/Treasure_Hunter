@@ -1,0 +1,6 @@
+{
+  "name": "2D Top-Down Adventure Educational Game",
+  "description": "เกมผจญภัยเรียนรู้ 2D มุมมอง Top-Down สำรวจ 5 เกาะ แก้ปริศนา เก็บสมบัติ และทำภารกิจ ภาษาไทย",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
