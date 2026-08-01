@@ -5,6 +5,9 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages serves this repository from /Treasure_Hunter/.
+    // Local development continues to use the site root.
+    base: process.env.GITHUB_ACTIONS ? '/Treasure_Hunter/' : '/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
